@@ -15,3 +15,6 @@ build/
 dist/*
 upload_pypi.sh
 =0.4.1
+.venv/
+.venv311/
+.venv-old/
